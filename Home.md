@@ -1,5 +1,7 @@
 Welcome to the amplifire-hello-world wiki!
 
+04/15/2021 standup meeting notes
+
 Alexander - Did 1st draft of ERD, will polish it later today and consult Ben before moving on to next steps
 
 Kameron - ERD (1st draft) done, will polish more and work on next steps tomorrow
