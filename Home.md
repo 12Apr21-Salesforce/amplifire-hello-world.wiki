@@ -22,7 +22,7 @@ Jayvious - Worked on getting more trailhead badges done.
 
 Dylan - Worked on getting some more trailhead badges. Did some more work on the project.
 
-Alexander - Did some trailhead badges, problem with pc.
+Alexander - Did some trailhead badges, and fixed problem with pc.
 
 Kevin - Worked on the project and getting more trailhead badges done.
 
