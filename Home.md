@@ -40,4 +40,4 @@ Jayvious - Worked on more trailhead badges. Going to get started on the second p
 
 Kameron - Worked on some more trailhead badges. Plaining to get started on the second part of the project.
 
-Caleb - Worked on some trailhead badges. Planing to get started on the second part of the project.
+Caleb - Worked on some trailhead badges. Planing to get started on the second part of the project as well as more trailhead badges.
