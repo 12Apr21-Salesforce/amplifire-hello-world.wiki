@@ -30,3 +30,14 @@ Kameron - Got some more project work done as well as getting trailhead badges.
 
 Caleb - Worked on getting more trailhead badges done.
 
+
+### 04/22/2021 standup meeting notes
+Dylan - Trailhead badges and trying to figure out last steps in week 1 project.
+
+Alexander - Worked on longer trailhead badges, Locked out of account this morning. Going to work on more trailhead badges as well as the second part of the project.
+
+Jayvious - Worked on more trailhead badges. Going to get started on the second part of the project.
+
+Kameron - Worked on some more trailhead badges. Plaining to get started on the second part of the project.
+
+Caleb - Worked on some trailhead badges. Planing to get started on the second part of the project.
