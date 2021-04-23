@@ -50,6 +50,6 @@ Jayvious - Worked on more trailhead badges. Going to work on more trailhead badg
 
 Kameron - Worked on some trailhead badges. Going to work on more trailhead badges.
 
-Caleb - Working on trailhead badges. Working on the data security badge and planning to work on more.
+Caleb - Working on trailhead badges. Working on the data security trailhead badge and planning to work on more.
 
 Alexander - Worked on some trailhead badges. Working on soql trailhead currently. Going to work on more trailhead badges.
