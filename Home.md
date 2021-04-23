@@ -41,3 +41,15 @@ Jayvious - Worked on more trailhead badges. Going to get started on the second p
 Kameron - Worked on some more trailhead badges. Plaining to get started on the second part of the project.
 
 Caleb - Worked on some trailhead badges. Planing to get started on the second part of the project as well as more trailhead badges.
+
+
+### 04/23/2021 standup meeting notes
+Dylan - Working on more trailhead badges. Going to work on more trailhead badges.
+
+Jayvious - Worked on more trailhead badges. Going to work on more trailhead badges.
+
+Kameron - Worked on some trailhead badges. Going to work on more trailhead badges.
+
+Caleb - Working on trailhead badges. Working on the data security badge and planning to work on more.
+
+Alexander - Worked on some trailhead badges. Working on soql trailhead currently. Going to work on more trailhead badges.
