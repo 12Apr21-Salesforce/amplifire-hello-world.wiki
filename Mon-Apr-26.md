@@ -1,4 +1,4 @@
-Dylan - Studied the DEX 450-403 material. Worked on the code challenges. Half of them done. 
+Dylan(leader) - Studied the DEX 450-403 material. Worked on the code challenges. Half of them done. 
 
 Kevin - Got half of the code challenges. Studied as DEX material. 
 
