@@ -8,6 +8,6 @@ Alexander - Trailhead badges. Spent awhile on problem 11 in the code challenges 
 
 Caleb - Trailhead badges. 
 
-Dylan - Studying for QC and doing notes from DEX 450 &403.
+Dylan - Trailhead badges. Studying for QC and doing notes from DEX 450 &403.
 
 Kevin - Trailhead badges. Order a "Salesforce" book and started reading, finished first chapter. 
