@@ -53,3 +53,17 @@ Kameron - Worked on some trailhead badges. Going to work on more trailhead badge
 Caleb - Working on trailhead badges. Working on the data security trailhead badge and planning to work on more. Work on the second part of the project over the weekend. 
 
 Alexander - Worked on some trailhead badges. Working on soql trailhead currently. Going to work on more trailhead badges. Work on the second part of the project over the weekend. 
+
+# Week 5/6/2021
+
+Kevin -  Project work. Final touches before the one-on-one
+
+Kameron - Trailheads preparing for the next set of material. Started to work on the presentation
+
+Dylan - Trailheads preparing for next set of material. Week 4 study Guide.
+
+Alexander - Trailheads preparing for next set of material. Messed around with SOQL loops.
+
+Caleb - Trailheads preparing for next set of material. Final touches on the project before the one on one 
+
+Jayvious -  Trailheads preparing for the next set of material. 
