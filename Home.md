@@ -67,3 +67,17 @@ Alexander - Trailheads preparing for next set of material. Messed around with SO
 Caleb - Trailheads preparing for next set of material. Final touches on the project before the one on one 
 
 Jayvious -  Trailheads preparing for the next set of material. 
+
+# Week 5/7/2021
+
+Caleb - Trailhead badges. Worked on presentation. Also fine tuned the Project 0-3
+
+Alexander - Trailheads and DEX 450 exercises
+
+Kevin - Trailheads and worked on fine tuned the Project for preparation for the one on one
+
+Kameron -  Trailhead badges. DEX 450 exercises and Presentation
+
+Dylan - Trailhead badges. DEX 450 exercise and presentation. 
+
+Jayvious - DEX 450 exercises and presentation.  
