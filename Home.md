@@ -95,3 +95,17 @@ Jayvious - Project stuff, but had a busy weekend.
 Kameron - Worked on the project and studied
 
 Kevin - Commited everything to github, had some roadblocks but it went smoothly, jotted down notes
+
+# 5/11/21 standup meeting notes
+
+Alexander - Worked on project and did trailheads to review. Going to work on presentation today.
+
+Caleb - Worked on finishing/polishing flow, and got it to work 
+
+Dylan - Studied for the Presentation/1-on-1
+
+Jayvious - Presentation work  
+
+Kameron - Worked on presentation
+
+Kevin - Continued adding missing parts to project. Began working on second visual force trailhead badge.
