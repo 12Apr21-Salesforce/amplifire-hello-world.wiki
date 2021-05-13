@@ -109,3 +109,15 @@ Jayvious - Presentation work
 Kameron - Worked on presentation
 
 Kevin - Continued adding missing parts to project. Began working on second visual force trailhead badge.
+
+# 5/13/21
+
+Alexander - Trailheads on upcoming material
+
+Dylan - Trailheads and reflection
+
+Jayvious - Reviewed and did trailheads
+
+Kameron - Reflected on Project
+
+Kevin - Trailheads
