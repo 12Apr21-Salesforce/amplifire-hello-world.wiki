@@ -110,7 +110,7 @@ Kameron - Worked on presentation
 
 Kevin - Continued adding missing parts to project. Began working on second visual force trailhead badge.
 
-# 5/13/21
+# 5/13/21 standup meeting notes
 
 Alexander - Trailheads on upcoming material
 
