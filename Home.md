@@ -121,3 +121,13 @@ Jayvious - Reviewed and did trailheads
 Kameron - Reflected on Project
 
 Kevin - Trailheads
+
+# 5/14/21
+
+Alexander - Worked on project functionality that can be adapted 
+
+Dylan - Visual Force quick start, Visualforce basics
+
+Jayvious - Github repo and Visual force quick start
+
+Kameron - Visual Force quick start
