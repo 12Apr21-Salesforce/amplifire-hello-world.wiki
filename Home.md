@@ -131,3 +131,12 @@ Dylan - Visual Force quick start, Visualforce basics
 Jayvious - Github repo and Visual force quick start
 
 Kameron - Visual Force quick start
+
+
+Dylan - Coding Challenge, trying to get set up for Project 1
+
+Kameron - Coding Challenge, resolved issues with package.xml for getting Project 1 set up
+
+Jayvious - Coding Challenge, worked on setting up Project 1
+
+Alexander - Coding Challenge, came up with an idea for Visualforce page
