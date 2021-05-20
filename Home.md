@@ -132,7 +132,7 @@ Jayvious - Github repo and Visual force quick start
 
 Kameron - Visual Force quick start
 
-# 5/20/21
+# 5/19/21
 
 Dylan - Coding Challenge, trying to get set up for Project 1
 
@@ -141,3 +141,13 @@ Kameron - Coding Challenge, resolved issues with package.xml for getting Project
 Jayvious - Coding Challenge, worked on setting up Project 1
 
 Alexander - Coding Challenge, came up with an idea for Visualforce page
+
+# 5/20/21
+
+Kameron - Worked on org migration, successfully migrated Jay's org to a shared development org
+
+Jayvious - Did Trailheads
+
+Dylan - Consulted Matt with project questions, worked on Trailheads
+
+Alexander - Did a trailhead on package.xml, studied visualforce
