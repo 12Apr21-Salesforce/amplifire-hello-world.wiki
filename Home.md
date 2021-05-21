@@ -151,3 +151,13 @@ Jayvious - Did Trailheads
 Dylan - Consulted Matt with project questions, worked on Trailheads
 
 Alexander - Did a trailhead on package.xml, studied visualforce
+
+#5/21/2021
+
+Kameron - Worked on getting the org set up, started thinking of ways to implement Visualforce page
+
+Jay - Set up a sandbox for Project 1 org, did Trailheads for sales cloud
+
+Alex - Did Trailheads, studied Visualforce
+
+Dylan - Worked on Visualforce page, did Trailheads, studied for admin
