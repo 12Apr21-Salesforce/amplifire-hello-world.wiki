@@ -161,3 +161,13 @@ Jay - Set up a sandbox for Project 1 org, did Trailheads for sales cloud
 Alex - Did Trailheads, studied Visualforce
 
 Dylan - Worked on Visualforce page, did Trailheads, studied for admin
+
+#6/8/2021
+
+Alex: Did a topic exam and studied for 1-on-1s. Did trailheads.
+
+Dylan: Trailheads, project work, and studied.
+
+Jay: Reviewed and did a topic exam.
+
+Kameron: Studied for 1-on-1s and worked on Aura component
