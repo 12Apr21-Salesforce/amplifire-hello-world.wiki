@@ -162,7 +162,7 @@ Alex - Did Trailheads, studied Visualforce
 
 Dylan - Worked on Visualforce page, did Trailheads, studied for admin
 
-#6/8/2021
+# 6/8/2021
 
 Alex: Did a topic exam and studied for 1-on-1s. Did trailheads.
 
