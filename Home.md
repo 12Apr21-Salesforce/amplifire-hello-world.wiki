@@ -171,3 +171,17 @@ Dylan: Trailheads, project work, and studied.
 Jay: Reviewed and did a topic exam.
 
 Kameron: Studied for 1-on-1s and worked on Aura component
+
+# 6/10/2021
+
+Group as a whole: Studied and did project work
+
+# 6/11/2021
+
+Alex: Restructured his class, component, got Apex controller connected and working
+
+Dylan: Added a bunch of data to org
+
+Jay: Project work and studying
+
+Kameron: Studied for cert
