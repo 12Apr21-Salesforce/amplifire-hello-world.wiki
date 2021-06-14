@@ -185,3 +185,13 @@ Dylan: Added a bunch of data to org
 Jay: Project work and studying
 
 Kameron: Studied for cert
+
+# 6/14/2021
+
+Alex: Worked on studying for admin exam and worked on project
+
+Dylan: Studied for admin, specifically the gaps in test results, got 2 super badges
+
+Jayvious: Project work for the most part
+
+Kameron: Studied and project work.
