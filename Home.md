@@ -198,10 +198,10 @@ Kameron: Studied and project work.
 
 # 6/16/2021
 
-Alex: Looked at Titan project, and PD exam.
+Alex: Looked at Titan project, and did PD exam.
 
-Dylan: Admin cert stuff 
+Dylan: Admin certification studying
 
 Jayvious: Worked on presentation notes
 
-Kameron: Looked at Titan and experience cloud. 
+Kameron: Looked at Titan project and experience cloud. 
