@@ -195,3 +195,13 @@ Dylan: Studied for admin, specifically the gaps in test results, got 2 super bad
 Jayvious: Project work for the most part
 
 Kameron: Studied and project work.
+
+# 6/16/2021
+
+Alex: Looked at Titan project, and PD exam.
+
+Dylan: Admin cert stuff 
+
+Jayvious: Worked on presentation notes
+
+Kameron: Looked at Titan and experience cloud. 
